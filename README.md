@@ -1,8 +1,7 @@
 # 🤖 AI Virtual Assistant Website
 Meet **Wednesday**, a voice-controlled virtual assistant that runs in your web browser. It's built with plain HTML, CSS, and JavaScript. Click a button, speak a command, and Wednesday answers out loud or opens what you need. There's nothing to install and no frameworks.
 
-🔗 **Live Demo:** [duddetipooja.github.io/AI-Virtual-Assistant-Website](https://duddetipooja.github.io/AI-Virtual-Assistant-Website/)
-
+🔗 **Live Demo:**https://virtual-chi-brown.vercel.app/index.html
 
 ## 🎙️ How to Use
 1. Open the website in **Google Chrome** or **Microsoft Edge**.
@@ -50,6 +49,7 @@ Meet **Wednesday**, a voice-controlled virtual assistant that runs in your web b
 
 
 ## 📁 Project Structure
+
 AI-Virtual-Assistant-Website/
 ├── index.html      # Home page with the voice assistant
 ├── about.html      # About page
@@ -60,6 +60,7 @@ AI-Virtual-Assistant-Website/
 ├── pomodoro.js     # Timer logic
 ├── style.css       # Styles
 └── AI-Robot.png    # Assistant image
+
 
 ## 🚀 Run Locally
 1. Clone the repository:
