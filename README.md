@@ -47,9 +47,9 @@ Meet **Wednesday**, a voice-controlled virtual assistant that runs in your web b
 | **JavaScript** | Voice commands and timer logic |
 | **Web Speech API** | Speech recognition and speech synthesis |
 
-
 ## 📁 Project Structure
 
+```
 AI-Virtual-Assistant-Website/
 ├── index.html      # Home page with the voice assistant
 ├── about.html      # About page
@@ -60,6 +60,7 @@ AI-Virtual-Assistant-Website/
 ├── pomodoro.js     # Timer logic
 ├── style.css       # Styles
 └── AI-Robot.png    # Assistant image
+```
 
 
 ## 🚀 Run Locally
